@@ -82,15 +82,19 @@
 
 ## 7. Структура проекта и запуск
 
+```text
+arctic_glacier_ch4_monitoring/
 ├── Project_arctic_glacier_ch4_monitoring.ipynb  # Основной ноутбук
 ├── README.md                                    # Документация проекта
 ├── requirements.txt                             # Зависимости Python
 ├── Hist_QC_add_train.png                        # График метрик
 └── examples_segmentation.png                    # Примеры масок
+```
 
 ### Инструкция по запуску:
 1. Установите зависимости: `pip install -r requirements.txt`
-2. Открыть ноутбук `.ipynb` и запустить все ячейки (веса модели из релиза `v1.0` загрузятся автоматически).
+2. Откройте ноутбук `Project_arctic_glacier_ch4_monitoring.ipynb` и запустите все ячейки (веса модели из релиза `v1.0` загрузятся автоматически).
+
 
 1. Установите зависимости: `pip install -r requirements.txt`
 2. Откройте ноутбук `.ipynb` и запустите все ячейки (веса модели из релиза `v1.0` загрузятся автоматически).
