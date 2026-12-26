@@ -91,11 +91,9 @@ arctic_glacier_ch4_monitoring/
 └── examples_segmentation.png                    # Примеры масок
 ```
 
+* **Веса модели:** архив `segformer_glacier_saved.zip` размещён в разделе [GitHub Releases (v1.0)](https://github.com) и скачивается автоматически при запуске ноутбука.
+
 ### Инструкция по запуску:
-1. Установите зависимости: `pip install -r requirements.txt`
-2. Откройте ноутбук `Project_arctic_glacier_ch4_monitoring.ipynb` и запустите все ячейки (веса модели из релиза `v1.0` загрузятся автоматически).
-
-
 1. Установите зависимости: `pip install -r requirements.txt`
 2. Откройте ноутбук `.ipynb` и запустите все ячейки (веса модели из релиза `v1.0` загрузятся автоматически).
 
